@@ -6,22 +6,3 @@
   "tradition_period": "1830s–1880s",
   "tradition_approach": "Targeted fine even-weight pen-and-ink outlines, crosshatching for tonal variation, muted ochre-sienna-moss watercolor wash, specimen isolation on cream ground, and taxonomic precision typical of Victorian geological survey plates"
 }
-```
-
----
-
-## Why this pairing scores well
-
-- `tradition_match` → very likely **true** — crosshatching, specimen isolation, earth-tone wash, cream ground are all strong grammar markers
-- `concept_match` → strong — the root path physically enacts gradient descent: local slope → steepest direction → convergence to minimum
-- `grammar_over_surface` → high — you're using crosshatching, not photographic shading; isolated specimen, not decorative composition
-- `anachronisms` → none — purely botanical/geological subject matter, nothing modern
-
----
-
-## One thing to watch for
-
-When you generate, check that **no text or annotations appeared** on the geological strata layers — Victorian illustration style sometimes triggers the model to add labels. If it does, add this line to the prompt and regenerate:
-```
-Absolutely no text, no handwritten annotations, no printed labels, 
-no lettering of any kind anywhere in the image.
