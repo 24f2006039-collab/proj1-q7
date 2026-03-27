@@ -1,0 +1,27 @@
+{
+  "prompt": "Victorian natural history illustration, 1860s style, pen-and-ink with delicate watercolor wash, depicting a cross-section botanical specimen study. A plant is shown in full vertical cross-section from surface soil to deep subterranean layers. The roots descend from the surface, branching and converging as they follow the steepest downward angle between each geological layer — always angling toward the lowest point, navigating around rocks and mineral deposits, converging into the deepest moisture-rich pocket at the base of the illustration. The root path traces a clear descent trajectory from upper left toward lower centre, following the gradient of each soil layer as it slopes. The geological strata are rendered in precise taxonomic detail — each layer labelled with fine crosshatching to distinguish clay, gravel, loam, and bedrock. The plant above ground is simple and unremarkable — all visual weight is below the surface. Fine even-weight pen outlines throughout. Delicate watercolor wash in muted earth tones — ochre, sienna, pale grey, moss green, cream paper ground. Taxonomic precision in the root hair detail. Isolated specimen on a plain cream-white ground. No decorative borders. No annotations. No text. No labels. No modern elements. No photographic shading or gradients — only fine crosshatching for tonal variation. Rendered as a museum specimen plate, scientific illustration style, as if from a Victorian geological and botanical survey publication.",
+  "model": "Banana (Gemini Imagen)",
+  "concept": "gradient descent",
+  "tradition_name": "Victorian natural history illustration",
+  "tradition_period": "1830s–1880s",
+  "tradition_approach": "Targeted fine even-weight pen-and-ink outlines, crosshatching for tonal variation, muted ochre-sienna-moss watercolor wash, specimen isolation on cream ground, and taxonomic precision typical of Victorian geological survey plates"
+}
+```
+
+---
+
+## Why this pairing scores well
+
+- `tradition_match` → very likely **true** — crosshatching, specimen isolation, earth-tone wash, cream ground are all strong grammar markers
+- `concept_match` → strong — the root path physically enacts gradient descent: local slope → steepest direction → convergence to minimum
+- `grammar_over_surface` → high — you're using crosshatching, not photographic shading; isolated specimen, not decorative composition
+- `anachronisms` → none — purely botanical/geological subject matter, nothing modern
+
+---
+
+## One thing to watch for
+
+When you generate, check that **no text or annotations appeared** on the geological strata layers — Victorian illustration style sometimes triggers the model to add labels. If it does, add this line to the prompt and regenerate:
+```
+Absolutely no text, no handwritten annotations, no printed labels, 
+no lettering of any kind anywhere in the image.
